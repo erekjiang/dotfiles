@@ -1,0 +1,55 @@
+# Ghostty Configuration - Best Practices
+# https://ghostty.org/docs/config/reference
+
+# --- Appearance ---
+# Auto-follow macOS light/dark mode
+theme = light:Catppuccin Latte,dark:Catppuccin Mocha
+
+# Subtle transparency with blur (frosted glass effect)
+background-opacity = 0.95
+background-blur = 20
+
+# Wide color gamut on Apple hardware
+window-colorspace = display-p3
+
+# --- Typography ---
+font-family = "JetBrains Mono"
+font-size = 15
+
+# Thicken fonts on Retina/HiDPI displays
+font-thicken = true
+
+# Add vertical breathing room
+adjust-cell-height = 5%
+
+# --- Window ---
+window-padding-x = 10
+window-padding-y = 10
+window-padding-balance = true
+
+# Restore window size/position between sessions
+window-save-state = always
+
+# Integrate tabs into native titlebar (saves vertical space)
+macos-titlebar-style = tabs
+
+# --- Behavior ---
+# Auto-copy selected text to clipboard
+copy-on-select = clipboard
+
+# Faster mouse scrolling
+mouse-scroll-multiplier = 2
+
+# Auto-detect shell integration (zsh/bash/fish)
+shell-integration = detect
+
+# --- Quick Terminal (macOS dropdown) ---
+# Toggle a system-wide dropdown terminal
+# Requires Accessibility permission in System Preferences
+keybind = cmd+grave_accent=toggle_quick_terminal
+quick-terminal-position = top
+quick-terminal-animation-duration = 0.2
+
+# --- Tab Navigation ---
+keybind = cmd+shift+right=next_tab
+keybind = cmd+shift+left=previous_tab
