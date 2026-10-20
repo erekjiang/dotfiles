@@ -2,8 +2,10 @@
 # https://ghostty.org/docs/config/reference
 
 # --- Appearance ---
-# Auto-follow macOS light/dark mode
-theme = light:Catppuccin Latte,dark:Catppuccin Mocha
+# Built-in theme (a snapshot is also kept in themes/ next to this file for portability).
+# To follow macOS light/dark mode instead:
+#   theme = light:GitHub Light High Contrast,dark:GitHub Dark High Contrast
+theme = GitHub Light High Contrast
 
 # Subtle transparency with blur (frosted glass effect)
 background-opacity = 0.95
